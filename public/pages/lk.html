@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Личный кабинет</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<!-- Шапка -->
+<div class="color">
+    <header class="shapka">
+      <a href="../index.html">
+        <img src="../assets/images/logo_shapka.svg" alt="АйТочка">
+      </a>
+        <a href="iphone17.html" class="shapkalist">iPhone</a>
+        <a href="/" class="shapkalist">iPad</a>
+        <a href="/" class="shapkalist">Mac</a>
+        <a href="/" class="shapkalist">Watch</a>
+        <a href="lk.html" class="HighIQmoney">
+        <button class="shapka_btn">
+            Личный кабинет
+        </button>
+        </a>
+
+        <!-- Бургер -->
+        <div class="burger">
+            <span></span>
+        </div>
+    </header>
+</div>
+
+<main class="lk">
+
+  <h2 id="hello"></h2>
+
+  <section class="user-info">
+    <h3>Информация о пользователе</h3>
+    <p><strong>Логин:</strong> <span id="username"></span></p>
+    <p>Кол-во заказов: 0</p>
+    <p>Последняя активность: в сети</p>
+  </section>
+
+  <h3 class="cart-title">Корзина</h3>
+
+  <div id="cartBox" class="cart-list"></div>
+
+  <div class="cart-total">
+    <h3>Итог</h3>
+    <p id="cartTotal">0 рублей</p>
+    <button>Перейти к оплате</button>
+  </div>
+
+</main>
+<footer>
+  <!-- Футер -->
+<div class="footer">
+  <div class="footer-content">
+    
+    <div class="footer-column">
+      <h1 class="footer-title">Каталог</h1>
+      <p class="footer-subtitle">Специализируемся на технике</p>
+      <div class="catalog-items">
+        <p class="catalog-item">iPhone</p>
+        <p class="catalog-item">Watch</p>
+        <p class="catalog-item">Mac</p>
+        <p class="catalog-item">iPad</p>
+      </div>
+    </div>
+
+    <div class="footer-column">
+      <h1 class="footer-title">Контакты</h1>
+      <p class="contact-info">+7 (3532) 60–77–44</p>
+      <p class="contact-info">itochka.store@gmail.com</p>
+    </div>
+
+    <div class="footer-column">
+      <h1 class="footer-title">Адрес</h1>
+      <p class="address">г. Оренбург, ул. 8 Марта, 36</p>
+    </div>
+    
+  </div>
+</div>
+</footer>
+
+<div class="modal" id="authModal">
+  <div class="modal-box">
+    <h3>Вход</h3>
+    <input id="loginInput" placeholder="Логин">
+    <button onclick="login()">Войти</button>
+  </div>
+</div>
+    <div class="go-top">▲</div>
+    <script src="../assets/js/korz+modal.js"></script>
+    <script src="../assets/js/slider.js"></script>
+    <script src="../assets/js/go-top.js"></script>
+    <script src="../assets/js/burger.js"></script>
+</body>
+</html>

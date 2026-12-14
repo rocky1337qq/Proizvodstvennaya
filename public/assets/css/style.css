@@ -1,0 +1,1445 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif; 
+}
+
+html, body {
+    overflow-x: hidden; 
+}
+
+/* Шапка сайта */
+.color {
+    background-color: #F8F8F8;
+}
+
+.shapka {
+    background-color: #F8F8F8;
+    display: flex;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 67px;
+}
+
+.shapkalist {
+    text-decoration: none;
+    color: #0C4589;
+    font-family: "Montserrat", sans-serif;
+    font-size: 30px;
+    font-weight: 200;
+    transition: color 0.3s ease;
+}
+.shapkalist:hover {
+    color: #0c3e7c;
+}
+
+.shapka_btn {
+    padding: 11px 15px;
+    background-color: #5749A5;
+    font-family: "Montserrat", sans-serif;
+    font-size: 30px;
+    font-weight: 300;
+    color: #fff;
+    border-radius: 10px;
+    margin-left: 43px;
+    border: none;
+    margin-right: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+}
+.shapka_btn:hover {
+    background-color: #463b85;
+}
+
+.HighIQmoney {
+    text-decoration: none;
+}
+
+
+/* бургер */
+
+.burger {
+  margin-left: auto;
+  display: none;
+  position: relative;
+  width: 40px;
+  height: 30px;
+  cursor: pointer;
+  z-index: 100;
+}
+
+.burger span {
+  position: absolute;
+  top: 13px;
+  width: 100%;
+  height: 4px;
+  background: #5749A5;
+  border-radius: 2px;
+  transition: .3s;
+}
+
+.burger::before,
+.burger::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 4px;
+  background: #5749A5;
+  border-radius: 2px;
+  transition: .3s;
+}
+
+.burger::before { top: 0; }
+.burger::after { bottom: 0; }
+
+
+.burger.active span { opacity: 0; }
+.burger.active::before {
+  transform: translateY(13px) rotate(45deg);
+}
+.burger.active::after {
+  transform: translateY(-13px) rotate(-45deg);
+}
+
+/* адаптив */
+
+@media (max-width: 1218px) {
+  .burger {
+    display: block;
+    flex-shrink: 0;
+    min-width: 40px;
+    min-height: 30px;
+  }
+
+  .shapka {
+    padding: 0 20px;
+    gap: 20px;
+  }
+
+  .shapkalist,
+  .shapka_btn {
+    display: none;
+  }
+
+  .shapka.active {
+    position: fixed;
+    inset: 0;
+    background: #F8F8F8;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 100px;
+    gap: 30px;
+    z-index: 99;
+  }
+
+  .shapka.active .shapkalist,
+  .shapka.active .shapka_btn {
+    display: block;
+  }
+
+  .shapka.active .burger {
+    position: fixed;
+    top: 30px;
+    right: 30px;
+  }
+}
+
+@media (max-width: 360px) {
+  .burger {
+    width: 36px;
+    height: 28px;
+  }
+
+  .burger span,
+  .burger::before,
+  .burger::after {
+    height: 3px;
+  }
+}
+
+
+
+/* Параллакс */
+.parallax {
+    background-image: url("../images/parallax.jpg");
+    background-position: center;
+    background-size: cover; 
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    height: 100vh; 
+    min-height: 600px; 
+}
+
+.parallax h2 {
+    font-family: "Montserrat";
+    font-size: clamp(50px, 8vw, 100px); 
+    font-weight: 400;
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Адаптив параллакс*/
+@media (max-width: 1024px) {
+    .parallax {
+        height: 90vh;
+    }
+}
+
+@media (max-width: 740px) {
+    .parallax {
+        background: url("../images/parallax_adapt.jpg") center center / cover no-repeat ;
+        height: 60vh; 
+    }
+    
+    .parallax h2 {
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .parallax {
+        height: 50vh;
+        min-height: 300px;
+    }
+    .parallax h2 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 430px) {
+    .parallax {
+        height: 40vh;
+    }
+    .parallax h2 {
+        font-size: 35px;
+    }
+}
+
+
+/* Новинки */
+
+.new-title h1 {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    color: #5749A5;
+}
+
+.new-title {
+    margin-top: 143px;
+    margin-bottom: 87px;
+}
+
+/* карточка с айфоном */
+
+.cart {
+    text-decoration: none;
+    color: black;
+}
+
+.iphone-cont1 {
+    cursor: pointer;
+    width: 325px;
+    min-height: 549px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease-in-out;
+}
+
+.iphone-cont1:hover {
+   transform: scale(1.03);
+}
+
+.iphone-cont1 img {
+    flex: 0 0 325px;
+}
+
+.iphone-cont1 h1, h2 {
+    flex: 1 0 auto;
+}
+
+/* Карточка текст */
+
+.iphone-cont1 h1 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 14px;
+}
+
+.iphone-cont1 h2 {
+    font-size: 20px;
+    font-weight: 400;
+    width: 104px;
+    max-height: 24px;
+}
+
+
+/* Кнопки тупые для карточки */
+
+.knopki {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 26px;
+}
+
+.korz-btn button {
+    background-color: #0C4589;
+    font-size: 20px;
+    color: #fff;
+    padding: 5px 46px 7px 44px;
+    border-radius: 5px;
+    border: none;
+    font-weight: 600;
+    width: 200px;
+    height: 36px;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+.korz-btn button:hover {
+    background-color: #0c3e7c;
+}
+
+.check-btn button {
+    background-color: #5749A5;
+    padding: 1.5px 34px;
+    border-radius: 5px;
+    border: none;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+.check-btn button:hover{
+    background-color: #463b85;
+}
+.check-btn {
+    width: 98px;
+    height: 36px;
+}
+
+.korz-btn {
+    width: 200px;
+    height: 36px;
+}
+
+
+/* контейнер айфоны */
+
+.grid {
+    width: 100%;
+    max-width: 1077px;
+    margin: 0 auto;
+    margin-bottom: 138px;
+}
+
+.iphone-grid {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(auto-fill, 325px);
+    column-gap: 51px;
+    row-gap: 63px;
+    justify-items: center;
+}
+
+/* Адаптив */
+
+@media (max-width: 1100px) {
+    .grid {
+        grid-template-columns: 3fr;
+    }
+}
+
+
+/* Линк на категории */
+
+.linkkateg {
+    margin: 0 auto;
+    width: 830px;
+    height: 204px;
+    background-color: #0C4589;
+    border-radius: 10px;
+    margin-bottom: 157px;
+}
+
+.linkkateg h1 {
+    font-size: 30px;
+    font-weight: bold;
+    padding-left: 24px;
+    color: white;
+    padding-top: 25px;
+}
+
+.linkkateg h2 {
+    font-size: 15px;
+    font-weight: 400;
+    padding-left: 24px;
+    color: white;
+    padding-top: 5px;
+}
+
+.linkkateg button {
+    margin-left: 451px;
+    margin-top: 50px;
+    padding: 7px 36px;
+    background-color: #5749A5;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    font-family: 'Montserrat';
+    cursor: pointer;
+}
+
+/* адаптив под линк на категориии */
+
+@media screen and (max-width: 1366px) {
+    .linkkateg {
+        width: 700px;
+        height: 172px;
+    }
+    
+    .linkkateg h1 {
+        font-size: 25px;
+        padding-top: 21px;
+    }
+    
+    .linkkateg h2 {
+        font-size: 13px;
+    }
+    
+    .linkkateg button {
+        margin-left: 381px;
+        margin-top: 42px;
+        font-size: 21px;
+        padding: 6px 30px;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .linkkateg {
+        width: 600px;
+        height: 148px;
+    }
+    
+    .linkkateg h1 {
+        font-size: 22px;
+        padding-top: 18px;
+        padding-left: 20px;
+    }
+    
+    .linkkateg h2 {
+        font-size: 11px;
+        padding-left: 20px;
+    }
+    
+    .linkkateg button {
+        margin-left: 326px;
+        margin-top: 36px;
+        font-size: 18px;
+        padding: 5px 26px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .linkkateg {
+        width: 500px;
+        height: 123px;
+    }
+    
+    .linkkateg h1 {
+        font-size: 18px;
+        padding-top: 15px;
+        padding-left: 18px;
+    }
+    
+    .linkkateg h2 {
+        font-size: 9px;
+        padding-left: 18px;
+    }
+    
+    .linkkateg button {
+        margin-left: 272px;
+        margin-top: 30px;
+        font-size: 15px;
+        padding: 4px 22px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .linkkateg {
+        width: 350px;
+        height: 200px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+    
+    .linkkateg h1 {
+        font-size: 22px;
+        padding-top: 0;
+        padding-left: 0;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    
+    .linkkateg h2 {
+        font-size: 14px;
+        padding-left: 0;
+        padding-top: 0;
+        text-align: center;
+        margin-bottom: 25px;
+    }
+    
+    .linkkateg button {
+        margin-left: 0;
+        margin-top: 0;
+        font-size: 16px;
+        padding: 10px 30px;
+        width: auto;
+    }
+}
+
+
+/* Айточка не просто точка */
+
+.itochka {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    background-color: #5749A5;
+    width: 815px;
+    height: 395px;
+    border-radius: 100px;
+    margin: 0 auto;
+    margin-bottom: 157px;
+}
+
+.logoI {
+    margin-top: 47px;
+    margin-bottom: 29px;
+}
+
+
+.itochka h1 {
+    font-size: 30px;
+    color: white;
+}
+
+.itochka h2 {
+    font-size: 25px;
+    color: white;
+    margin-top: 23px;
+    max-height: 60px;
+    text-align: center;
+}
+
+.social img {
+    margin-top: 53px;
+    margin-right: 45px;
+}                       
+
+.inst {
+    padding-left: 35px;
+}
+
+/* Адаптив айточка не прост точка */
+
+@media screen and (max-width: 1024px) {
+    .itochka {
+        width: 650px;
+        height: 320px;
+        border-radius: 85px;
+        margin-bottom: 120px;
+    }
+    
+    .logoI {
+        margin-top: 35px;
+        margin-bottom: 20px;
+    }
+    
+    .logoI img {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .itochka h1 {
+        font-size: 24px;
+    }
+    
+    .itochka h2 {
+        font-size: 18px;
+        margin-top: 15px;
+    }
+    
+    .social {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        margin-top: 40px; 
+        gap: 30px;
+    }
+    
+    .social img {
+        width: 30px;
+        height: 30px;
+        margin: 0;
+    }
+    
+    .inst {
+        padding-left: 0;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .itochka {
+        width: 500px;
+        height: 250px;
+        border-radius: 70px;
+        margin-bottom: 100px;
+    }
+    
+    .logoI {
+        margin-top: 30px; 
+        margin-bottom: 15px;
+    }
+    
+    .logoI img {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .itochka h1 {
+        font-size: 20px;
+    }
+    
+    .itochka h2 {
+        font-size: 15px;
+        margin-top: 12px;
+    }
+    
+    .social {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        margin-top: 30px;
+        gap: 25px;
+    }
+    
+    .social img {
+        width: 25px;
+        height: 25px;
+        margin: 0;
+    }
+    
+    .inst {
+        padding-left: 0;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .itochka {
+        width: 350px;
+        height: 200px;
+        border-radius: 60px;
+        margin-bottom: 80px;
+    }
+    
+    .logoI {
+        margin-top: 25px; 
+        margin-bottom: 10px;
+    }
+    
+    .logoI img {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .itochka h1 {
+        font-size: 18px;
+    }
+    
+    .itochka h2 {
+        font-size: 13px;
+        margin-top: 10px;
+    }
+    
+    .social {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        margin-top: 25px;
+        gap: 20px;
+    }
+    
+    .social img {
+        width: 22px;
+        height: 22px;
+        margin: 0;
+    }
+    
+    .inst {
+        padding-left: 0;
+    }
+}
+
+/* футер */
+
+
+.footer {
+    width: 100%;
+    background-color: #0C4589;
+    padding: 80px 0;
+    font-family: Arial, sans-serif;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif; 
+}
+
+.footer-column {
+    flex: 1;
+    padding: 0 20px;
+}
+
+.footer-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.footer-subtitle {
+    font-size: 16px;
+    color: white;
+    margin-bottom: 25px;
+    text-align: left;
+    font-weight: 200;
+}
+
+.catalog-items {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.catalog-item {
+    font-size: 18px;
+    color: white;
+    text-align: left;
+    margin: 0;
+    padding: 0;
+}
+
+.contact-info {
+    font-size: 18px;
+    color: white;
+    margin-bottom: 15px;
+    text-align: left;
+    font-weight: 200;
+}
+
+.address {
+    font-size: 18px;
+    color: white;
+    text-align: left;
+    line-height: 1.5;
+    font-weight: 200;
+}
+
+/* Адаптив для футера */
+@media screen and (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .footer {
+        text-align: center;
+    }
+    
+    .footer-column {
+        padding: 0;
+        width: 100%;
+    }
+    
+    .footer-title {
+        font-size: 22px;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+    
+    .footer-subtitle {
+        font-size: 15px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    
+    .catalog-item,
+    .contact-info,
+    .address {
+        font-size: 16px;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .footer {
+        padding: 60px 0;
+    }
+    
+    .footer-title {
+        font-size: 20px;
+        text-align: center;
+    }
+    
+    .footer-subtitle {
+        font-size: 14px;
+        text-align: center;
+    }
+    
+    .catalog-item,
+    .contact-info,
+    .address {
+        text-align: center;
+        font-size: 15px;
+    }
+}
+
+
+
+/* Страница категорий */
+
+/* Категории товаров */
+
+.textpres h1 {
+    font-size: 50px;
+    font-weight: 800;
+    text-align: center;
+    margin-top: 74px;
+    margin-bottom: 58px;
+}
+
+.textpres h2 {
+    font-size: 30px;
+    font-weight: normal;
+    text-align: center;
+    margin-bottom: 150px;
+}
+
+/* Карточки с категориями */
+.carr {
+    margin: 0 auto;
+    max-width: 1200px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 20px;
+    justify-content: center;
+    background-color: #fff;
+    margin-bottom: 200px;
+}
+
+.product-block {
+    width: 325px;
+    height: 386px;
+    background-color: #F6F6F9;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 20px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out; 
+    cursor: pointer;
+}
+
+.product-block:hover {
+    transform: scale(1.05);
+}
+
+.product-image {
+    width: 100%;
+    height:250px;
+    margin-top: 15px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.product-name {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 30px;
+    color: #000;
+    text-align: center;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    line-height: 1.2;
+    text-decoration: none;
+}
+
+.alabugaPOLITEX {
+    text-decoration: none;
+}
+
+        
+.product-block {
+    filter: drop-shadow(0px 5px 10px rgba(0, 0, 0, 0.1));
+}
+
+/* кнопка прокрутки вверх */
+
+.go-top {
+    position: fixed;
+    right: 30px;
+    top: 90%;
+    transform: translateY(-50%);
+    font-size: 20px;
+    cursor: pointer;
+    padding: 10px 15px;
+    color: #463b85;
+    border: 1px solid #5749A5;
+    background-color: rgba(0, 51, 153, 0.1);
+    padding: 15px 10px;
+    user-select: none;
+    display: none;
+}
+
+.go-top--show {
+    display: block;
+}
+
+.go-top:hover {
+    color: rgba(0, 51, 153, 0.8);
+    border: 1px solid #463b85;
+    background-color: rgba(0, 51, 153, 0.15);
+}
+
+
+/* Карточка товараа */
+
+/* Хлебные крошки */
+
+.breadcrumbs {
+  max-width: 1077px;
+  margin: 20px auto 40px;
+  font-size: 14px;
+}
+
+.breadcrumbs a {
+  text-decoration: none;
+  color: #5749A5;
+}
+
+.breadcrumbs span {
+  margin: 0 6px;
+}
+
+/* Страница товара */
+
+.product-page {
+  max-width: 1077px;
+  margin: 0 auto 120px;
+  display: flex;
+  gap: 60px;
+}
+
+/* Слайдер */
+
+.product-slider {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.product-slider img {
+  width: 380px;
+}
+
+.arrow {
+  font-size: 40px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  user-select: none;
+  color: #5749A5;
+}
+
+
+/* Опции */
+
+.product-options {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.option span {
+  width: 80px;
+}
+
+.badge {
+  border: 1px solid #5749A5;
+  padding: 4px 16px;
+  border-radius: 6px;
+}
+
+.badge.orange {
+  background-color: #F68849;
+  color: #F68849;
+}
+
+/* Цена и кнопка */
+
+.product-price {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 26px;
+  font-weight: normal;
+}
+
+.add-to-cart {
+  background-color: white;
+  color: black;
+  font-size: 20px;
+  font-weight: bold;
+  max-height: 51px;
+  max-width: 649px;
+  padding: 14px 214px;
+  border: 2px solid #5749A5;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: center;
+
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-info h1 {
+    margin-bottom: 27px;
+}
+
+.product-warning {
+    margin-bottom: 55px;
+}
+
+
+/* адаптивчик для карточки */
+
+@media (max-width: 1024px) {
+  .product-page {
+    gap: 40px;
+    padding: 0 20px;
+  }
+
+  .product-slider img {
+    width: 320px;
+  }
+
+  .add-to-cart {
+    padding: 14px 120px;
+  }
+}
+
+@media (max-width: 768px) {
+  .product-page {
+    flex-direction: column;
+    gap: 40px;
+    margin-bottom: 80px;
+  }
+
+  .product-slider {
+    justify-content: center;
+  }
+
+  .product-slider img {
+    width: 100%;
+    max-width: 360px;
+  }
+
+  .product-info {
+    max-width: 100%;
+  }
+
+  .option span {
+    width: 70px;
+  }
+
+  .add-to-cart {
+    width: 100%;
+    max-width: none;
+    padding: 14px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .breadcrumbs {
+    font-size: 12px;
+    margin-bottom: 20px;
+    padding: 0 10px;
+  }
+
+  .product-info h1 {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .product-warning {
+    font-size: 13px;
+    margin-bottom: 30px;
+  }
+
+  .product-price {
+    font-size: 22px;
+  }
+
+  .arrow {
+    font-size: 32px;
+  }
+}
+
+
+/* модалка */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.4);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-box {
+  background: #fff;
+  padding: 30px;
+  width: 280px;
+  text-align: center;
+  border-radius: 6px;
+}
+
+.modal-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 15px 0;
+}
+
+
+
+
+
+
+/* лк */
+
+.lk {
+  max-width: 900px;
+  margin: 40px auto 120px;
+  padding: 0 20px;
+  width: 100%;
+}
+
+
+
+.lk h2 {
+  font-size: 22px;
+  margin-bottom: 25px;
+  color: #0C4589;
+}
+
+.user-info {
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin-bottom: 40px;
+}
+
+.user-info h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.user-info p {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.cart-title {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.cart-list {
+  max-width: 600px;
+  margin-bottom: 40px;
+}
+
+.cart-item {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.cart-item img {
+  width: 90px;
+}
+
+.cart-info h4 {
+  font-size: 15px;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.cart-info span {
+  font-size: 14px;
+  color: #333;
+}
+
+
+.cart-total {
+  width: 320px;
+  background: #0C4589;
+  color: #fff;
+  padding: 25px;
+  text-align: center;
+}
+
+.cart-total h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.cart-total p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.cart-total button {
+  width: 100%;
+  padding: 10px;
+  background: #5749A5;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.cart-total button:hover {
+  background: #463b85;
+}
+
+/* модалка */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-box {
+  background: #fff;
+  width: 300px;
+  padding: 30px;
+  text-align: center;
+}
+
+.modal-box h3 {
+  margin-bottom: 15px;
+}
+
+.modal-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+}
+
+.modal-box button {
+  width: 100%;
+  padding: 10px;
+  background: #5749A5;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+.modal-box button:hover {
+  background: #463b85;
+}
+
+/* модалка адаптив */
+
+@media (max-width: 768px) {
+  .cart-total {
+    width: 100%;
+  }
+
+  .cart-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cart-item img {
+    width: 120px;
+  }
+}
+
+
+
+/* стили для кнопок в лк */
+.cart-item {
+  display: flex;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-item img {
+  width: 90px;
+  height: auto;
+}
+
+.cart-info {
+  flex: 1;
+}
+
+.cart-info p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+
+.cart-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.cart-controls button {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  border: 1px solid #5749A5;
+  background: #fff;
+  color: #5749A5;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cart-controls button:hover {
+  background: #5749A5;
+  color: #fff;
+}
+
+.cart-controls span {
+  min-width: 24px;
+  text-align: center;
+  font-weight: 600;
+}
+
+
+
+.cart-controls .remove {
+  border-color: #d9534f;
+  color: #d9534f;
+}
+
+.cart-controls .remove:hover {
+  background: #d9534f;
+  color: #fff;
+}
+
+
+
+#cartTotal {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+
+/* адаптив лк и корзины */
+
+@media (max-width: 768px) {
+  .lk h2 {
+    font-size: 24px;
+  }
+
+  .user-info h3 {
+    font-size: 20px;
+  }
+
+  .user-info p,
+  .cart-info p,
+  .cart-info span {
+    font-size: 16px;
+  }
+    .lk {
+    margin-bottom: 60px;
+  }
+  
+}
+
+
+@media (max-width: 480px) {
+  .lk h2 {
+    font-size: 22px;
+  }
+
+  .cart-info p {
+    font-size: 15px;
+  }
+    .lk {
+    margin-bottom: 40px;
+  }
+}
+
+
+
+
