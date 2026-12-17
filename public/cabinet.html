@@ -4,25 +4,23 @@
   <meta charset="UTF-8">
   <title>Личный кабинет</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="/styles/main.css">
 </head>
-<body>
+<body data-page="cabinet">
 
 <!-- Шапка -->
 <div class="color">
     <header class="shapka">
-      <a href="../index.html">
-        <img src="../assets/images/logo_shapka.svg" alt="АйТочка">
+      <a href="/index.html">
+        <img src="/images/logo_shapka.svg" alt="АйТочка">
       </a>
-        <a href="iphone17.html" class="shapkalist">iPhone</a>
-        <a href="/" class="shapkalist">iPad</a>
-        <a href="/" class="shapkalist">Mac</a>
-        <a href="/" class="shapkalist">Watch</a>
-        <a href="lk.html" class="HighIQmoney">
-        <button class="shapka_btn">
+        <a href="/iphone17.html" class="shapkalist">iPhone</a>
+        <a href="/catalog.html" class="shapkalist">iPad</a>
+        <a href="/catalog.html" class="shapkalist">Mac</a>
+        <a href="/catalog.html" class="shapkalist">Watch</a>
+        <button class="shapka_btn" id="accountBtn">
             Личный кабинет
         </button>
-        </a>
 
         <!-- Бургер -->
         <div class="burger">
@@ -38,8 +36,8 @@
   <section class="user-info">
     <h3>Информация о пользователе</h3>
     <p><strong>Логин:</strong> <span id="username"></span></p>
-    <p>Кол-во заказов: 0</p>
-    <p>Последняя активность: в сети</p>
+    <p>Кол-во заказов: <span style="opacity:.7">см. историю ниже</span></p>
+    <p>Бонусная активность: в пути</p>
   </section>
 
   <h3 class="cart-title">Корзина</h3>
@@ -48,9 +46,12 @@
 
   <div class="cart-total">
     <h3>Итог</h3>
-    <p id="cartTotal">0 рублей</p>
-    <button>Перейти к оплате</button>
+    <p id="cartTotal">0 ₽</p>
+    <button id="placeOrderBtn" type="button">Перейти к оплате</button>
   </div>
+
+  <h3 class="cart-title" style="margin-top:40px;">Мои заказы</h3>
+  <div id="ordersBox" class="cart-list"></div>
 
 </main>
 <footer>
@@ -92,9 +93,7 @@
   </div>
 </div>
     <div class="go-top">▲</div>
-    <script src="../assets/js/korz+modal.js"></script>
-    <script src="../assets/js/slider.js"></script>
-    <script src="../assets/js/go-top.js"></script>
-    <script src="../assets/js/burger.js"></script>
+    <script src="/js/app.js"></script>
+    <script src="/js/slider.js"></script>
 </body>
 </html>

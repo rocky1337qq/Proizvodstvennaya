@@ -1,8 +1,8 @@
 document.addEventListener("DOMContentLoaded", () => {
   const images = [
-    "../assets/images/17promaxORANGE.jpg",
-    "../assets/images/iphoneORANGE-2.jpg",
-    "../assets/images/iphoneORANGE-3.jpg"
+    "/images/17promaxORANGE.jpg",
+    "/images/iphoneORANGE-2.jpg",
+    "/images/iphoneORANGE-3.jpg"
   ];
 
   let index = 0;

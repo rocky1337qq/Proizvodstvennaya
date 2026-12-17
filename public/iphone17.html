@@ -4,25 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>АйТочка</title>
-    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="/styles/main.css">
 </head>
-<body>
+<body data-page="catalog">
 
 <!-- Шапка -->
 <div class="color">
     <header class="shapka">
-      <a href="../index.html">
-        <img src="../assets/images/logo_shapka.svg" alt="АйТочка">
+      <a href="/index.html">
+        <img src="/images/logo_shapka.svg" alt="АйТочка">
       </a>
-        <a href="iphone17.html" class="shapkalist">iPhone</a>
-        <a href="/" class="shapkalist">iPad</a>
-        <a href="/" class="shapkalist">Mac</a>
-        <a href="/" class="shapkalist">Watch</a>
-        <a href="lk.html" class="HighIQmoney">
-        <button class="shapka_btn">
+        <a href="/iphone17.html" class="shapkalist">iPhone</a>
+        <a href="/catalog.html" class="shapkalist">iPad</a>
+        <a href="/catalog.html" class="shapkalist">Mac</a>
+        <a href="/catalog.html" class="shapkalist">Watch</a>
+        <button class="shapka_btn" id="accountBtn">
             Личный кабинет
         </button>
-        </a>
 
         <!-- Бургер -->
         <div class="burger">
@@ -43,27 +41,27 @@
     <section class="cards">  
 <div class="grid iphone-grid">
 
-<a href="/" class="cart">
+<a href="/catalog.html" class="cart">
   <div class="iphone-cont1">
-    <img src="../assets/images/17promaxDEEP.jpg" alt="iPhone 17 Pro Max Deep Blue">
+    <img src="/images/17promaxDEEP.jpg" alt="iPhone 17 Pro Max Deep Blue">
     <h1>iPhone 17 Pro Max 2Tb Deep Blue (Тёмно-синий) Sim</h1>
     <h2>208 990 р.</h2>
     <div class="knopki">
       <div class="korz-btn">
-        <button>В корзину</button>
+        <button onclick="event.preventDefault(); addToCart({id:'iphone-17-pro-max-2tb-deep-blue-тёмно-синий-sim', name:"iPhone 17 Pro Max 2Tb Deep Blue (Тёмно-синий) Sim", price:208990, img:'/images/17promaxDEEP.jpg'})">В корзину</button>
       </div>
       <div class="check-btn">
         <button>
-          <img src="../assets/images/Search.svg" alt="Поиск">
+          <img src="/images/Search.svg" alt="Поиск">
         </button>
       </div>
     </div>
   </div>
 </a>
 
-<a href="black17promax.html" class="cart">
+<a href="/black17promax.html" class="cart">
   <div class="iphone-cont1">
-    <img src="../assets/images/17promaxORANGE.jpg" alt="iPhone 17 Pro Max Cosmic Orange">
+    <img src="/images/17promaxORANGE.jpg" alt="iPhone 17 Pro Max Cosmic Orange">
     <h1>iPhone 17 Pro Max 2Tb Cosmic Orange (Космический Оранжевый) Sim</h1>
     <h2>208 990 р.</h2>
     <div class="knopki">
@@ -72,76 +70,76 @@
         id:'iphone17PROMAX',
         name:'iPhone 17 Pro Max 2Tb Cosmic Orange (Космический Оранжевый) Sim',
         price:208990,
-        img:'../assets/images/17promaxORANGE.jpg'
+        img: '/images/17promaxORANGE.jpg'
         })"> В корзину
     </button>
       </div>
       <div class="check-btn">
         <button>
-          <img src="../assets/images/Search.svg" alt="Поиск">
+          <img src="/images/Search.svg" alt="Поиск">
         </button>
       </div>
     </div>
   </div>
 </a>
     
-<a href="/" class="cart">
+<a href="/catalog.html" class="cart">
   <div class="iphone-cont1">
-    <img src="../assets/images/17promaxSILVER.jpg" alt="iPhone 17 Pro Max Silver">
+    <img src="/images/17promaxSILVER.jpg" alt="iPhone 17 Pro Max Silver">
     <h1>iPhone 17 Pro Max 2Tb Silver (Серебристый) Sim</h1>
     <h2>208 990 р.</h2>
     <div class="knopki">
       <div class="korz-btn">
-        <button>В корзину</button>
+        <button onclick="event.preventDefault(); addToCart({id:'iphone-17-pro-max-2tb-silver-серебристый-sim', name:"iPhone 17 Pro Max 2Tb Silver (Серебристый) Sim", price:208990, img:'/images/17promaxSILVER.jpg'})">В корзину</button>
       </div>
       <div class="check-btn">
         <button>
-          <img src="../assets/images/Search.svg" alt="Поиск">
+          <img src="/images/Search.svg" alt="Поиск">
         </button>
       </div>
     </div>
   </div>
 </a>
 
-<a href="/" class="cart">
+<a href="/catalog.html" class="cart">
   <div class="iphone-cont1">
-    <img src="../assets/images/17SAGE.jpg" alt="iPhone 17 Sage Green">
+    <img src="/images/17SAGE.jpg" alt="iPhone 17 Sage Green">
     <h1>iPhone 17 512gb Sage (Зелёный) Sim</h1>
     <h2>208 990 р.</h2>
     <div class="knopki">
       <div class="korz-btn">
-        <button>В корзину</button>
+        <button onclick="event.preventDefault(); addToCart({id:'iphone-17-512gb-sage-зелёный-sim', name:"iPhone 17 512gb Sage (Зелёный) Sim", price:208990, img:'/images/17SAGE.jpg'})">В корзину</button>
       </div>
       <div class="check-btn">
         <button>
-          <img src="../assets/images/Search.svg" alt="Поиск">
+          <img src="/images/Search.svg" alt="Поиск">
         </button>
       </div>
     </div>
   </div>
 </a>
 
-<a href="/" class="cart">
+<a href="/catalog.html" class="cart">
   <div class="iphone-cont1">
-    <img src="../assets/images/17BLACK.jpg" alt="iPhone 17 Classic Black">
+    <img src="/images/17BLACK.jpg" alt="iPhone 17 Classic Black">
     <h1>iPhone 17 512gb Classic Black (Чёрный) Sim</h1>
     <h2>208 990 р.</h2>
     <div class="knopki">
       <div class="korz-btn">
-        <button>В корзину</button>
+        <button onclick="event.preventDefault(); addToCart({id:'iphone-17-512gb-classic-black-чёрный-sim', name:"iPhone 17 512gb Classic Black (Чёрный) Sim", price:208990, img:'/images/17BLACK.jpg'})">В корзину</button>
       </div>
       <div class="check-btn">
         <button>
-          <img src="../assets/images/Search.svg" alt="Поиск">
+          <img src="/images/Search.svg" alt="Поиск">
         </button>
       </div>
     </div>
   </div>
 </a>
 
-<a href="/" class="cart">
+<a href="/catalog.html" class="cart">
   <div class="iphone-cont1">
-    <img src="../assets/images/17WHITE.jpg" alt="iPhone 17 White">
+    <img src="/images/17WHITE.jpg" alt="iPhone 17 White">
     <h1>iPhone 17 512gb White (Белый) Sim</h1>
     <h2>208 990 р.</h2>
     <div class="knopki">
@@ -150,13 +148,13 @@
         id:'iphone17',
         name:'iPhone 17 512gb White (Белый) Sim',
         price:208990,
-        img:'../assets/images/17WHITE.jpg'
+        img: '/images/17WHITE.jpg'
         })"> В корзину
     </button>
       </div>
       <div class="check-btn">
         <button>
-          <img src="../assets/images/Search.svg" alt="Поиск">
+          <img src="/images/Search.svg" alt="Поиск">
         </button>
       </div>
     </div>
@@ -204,8 +202,6 @@
   </div>
 </div>
 <div class="go-top">▲</div>
-<script src="../assets/js/korz+modal.js"></script>
-<script src="../assets/js/go-top.js"></script>
-<script src="../assets/js/burger.js"></script>
+<script src="/js/app.js"></script>
 </body>
 </html>
