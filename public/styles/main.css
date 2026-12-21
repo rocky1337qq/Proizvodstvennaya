@@ -32,7 +32,7 @@ html, body {
     text-decoration: none;
     color: #0C4589;
     font-family: "Montserrat", sans-serif;
-    font-size: 30px;
+    font-size: clamp(20px, 2.4vw, 30px);
     font-weight: 200;
     transition: color 0.3s ease;
 }
@@ -41,16 +41,16 @@ html, body {
 }
 
 .shapka_btn {
-    padding: 11px 15px;
+    padding: clamp(8px, 1vw, 11px) clamp(10px, 1.3vw, 15px);
     background-color: #5749A5;
     font-family: "Montserrat", sans-serif;
-    font-size: 30px;
+    font-size: clamp(18px, 2.4vw, 30px);
     font-weight: 300;
     color: #fff;
     border-radius: 10px;
-    margin-left: 43px;
+    margin-left: clamp(0px, 3.4vw, 43px);
     border: none;
-    margin-right: 25px;
+    margin-right: clamp(8px, 2vw, 25px);
     cursor: pointer;
     transition: background-color 0.3s ease;
     text-decoration: none;
@@ -185,7 +185,7 @@ html, body {
 
 .parallax h2 {
     font-family: "Montserrat";
-    font-size: clamp(50px, 8vw, 100px); 
+    font-size: clamp(28px, 8vw, 100px);
     font-weight: 400;
     color: #fff;
     margin: 0;
@@ -215,17 +215,11 @@ html, body {
         height: 50vh;
         min-height: 300px;
     }
-    .parallax h2 {
-        font-size: 40px;
-    }
 }
 
 @media (max-width: 430px) {
     .parallax {
         height: 40vh;
-    }
-    .parallax h2 {
-        font-size: 35px;
     }
 }
 
@@ -234,7 +228,7 @@ html, body {
 
 .new-title h1 {
     text-align: center;
-    font-size: 50px;
+    font-size: clamp(28px, 4vw, 50px);
     font-weight: bold;
     color: #5749A5;
 }
@@ -275,13 +269,13 @@ html, body {
 /* Карточка текст */
 
 .iphone-cont1 h1 {
-    font-size: 20px;
+    font-size: clamp(16px, 1.6vw, 20px);
     font-weight: bold;
     margin-top: 14px;
 }
 
 .iphone-cont1 h2 {
-    font-size: 20px;
+    font-size: clamp(16px, 1.6vw, 20px);
     font-weight: 400;
     width: 104px;
     max-height: 24px;
@@ -298,7 +292,7 @@ html, body {
 
 .korz-btn button {
     background-color: #0C4589;
-    font-size: 20px;
+    font-size: clamp(15px, 1.6vw, 20px);
     color: #fff;
     padding: 5px 46px 7px 44px;
     border-radius: 5px;
@@ -374,7 +368,7 @@ html, body {
 }
 
 .linkkateg h1 {
-    font-size: 30px;
+    font-size: clamp(18px, 2.4vw, 30px);
     font-weight: bold;
     padding-left: 24px;
     color: white;
@@ -382,7 +376,7 @@ html, body {
 }
 
 .linkkateg h2 {
-    font-size: 15px;
+    font-size: clamp(11px, 1.2vw, 15px);
     font-weight: 400;
     padding-left: 24px;
     color: white;
@@ -390,6 +384,7 @@ html, body {
 }
 
 .linkkateg button {
+    font-size: clamp(14px, 2vw, 25px);
     margin-left: 451px;
     margin-top: 50px;
     padding: 7px 36px;
@@ -397,7 +392,6 @@ html, body {
     border-radius: 5px;
     border: none;
     color: white;
-    font-size: 25px;
     font-weight: bold;
     font-family: 'Montserrat';
     cursor: pointer;
@@ -412,18 +406,16 @@ html, body {
     }
     
     .linkkateg h1 {
-        font-size: 25px;
         padding-top: 21px;
     }
     
     .linkkateg h2 {
-        font-size: 13px;
+        margin-bottom: 4px;
     }
     
     .linkkateg button {
         margin-left: 381px;
         margin-top: 42px;
-        font-size: 21px;
         padding: 6px 30px;
     }
 }
@@ -435,20 +427,17 @@ html, body {
     }
     
     .linkkateg h1 {
-        font-size: 22px;
         padding-top: 18px;
         padding-left: 20px;
     }
     
     .linkkateg h2 {
-        font-size: 11px;
         padding-left: 20px;
     }
     
     .linkkateg button {
         margin-left: 326px;
         margin-top: 36px;
-        font-size: 18px;
         padding: 5px 26px;
     }
 }
@@ -460,20 +449,17 @@ html, body {
     }
     
     .linkkateg h1 {
-        font-size: 18px;
         padding-top: 15px;
         padding-left: 18px;
     }
     
     .linkkateg h2 {
-        font-size: 9px;
         padding-left: 18px;
     }
     
     .linkkateg button {
         margin-left: 272px;
         margin-top: 30px;
-        font-size: 15px;
         padding: 4px 22px;
     }
 }
@@ -491,7 +477,6 @@ html, body {
     }
     
     .linkkateg h1 {
-        font-size: 22px;
         padding-top: 0;
         padding-left: 0;
         text-align: center;
@@ -499,7 +484,6 @@ html, body {
     }
     
     .linkkateg h2 {
-        font-size: 14px;
         padding-left: 0;
         padding-top: 0;
         text-align: center;
@@ -509,7 +493,6 @@ html, body {
     .linkkateg button {
         margin-left: 0;
         margin-top: 0;
-        font-size: 16px;
         padding: 10px 30px;
         width: auto;
     }
@@ -538,12 +521,12 @@ html, body {
 
 
 .itochka h1 {
-    font-size: 30px;
+    font-size: clamp(16px, 2.4vw, 30px);
     color: white;
 }
 
 .itochka h2 {
-    font-size: 25px;
+    font-size: clamp(13px, 1.6vw, 25px);
     color: white;
     margin-top: 23px;
     max-height: 60px;
@@ -579,12 +562,7 @@ html, body {
         height: 60px;
     }
     
-    .itochka h1 {
-        font-size: 24px;
-    }
-    
     .itochka h2 {
-        font-size: 18px;
         margin-top: 15px;
     }
     
@@ -625,12 +603,7 @@ html, body {
         height: 50px;
     }
     
-    .itochka h1 {
-        font-size: 20px;
-    }
-    
     .itochka h2 {
-        font-size: 15px;
         margin-top: 12px;
     }
     
@@ -671,12 +644,7 @@ html, body {
         height: 40px;
     }
     
-    .itochka h1 {
-        font-size: 18px;
-    }
-    
     .itochka h2 {
-        font-size: 13px;
         margin-top: 10px;
     }
     
@@ -725,7 +693,7 @@ html, body {
 }
 
 .footer-title {
-    font-size: 24px;
+    font-size: clamp(18px, 1.9vw, 24px);
     font-weight: bold;
     color: white;
     margin-bottom: 20px;
@@ -733,7 +701,7 @@ html, body {
 }
 
 .footer-subtitle {
-    font-size: 16px;
+    font-size: clamp(13px, 1.3vw, 16px);
     color: white;
     margin-bottom: 25px;
     text-align: left;
@@ -747,7 +715,7 @@ html, body {
 }
 
 .catalog-item {
-    font-size: 18px;
+    font-size: clamp(14px, 1.4vw, 18px);
     color: white;
     text-align: left;
     margin: 0;
@@ -755,7 +723,7 @@ html, body {
 }
 
 .contact-info {
-    font-size: 18px;
+    font-size: clamp(14px, 1.4vw, 18px);
     color: white;
     margin-bottom: 15px;
     text-align: left;
@@ -763,7 +731,7 @@ html, body {
 }
 
 .address {
-    font-size: 18px;
+    font-size: clamp(14px, 1.4vw, 18px);
     color: white;
     text-align: left;
     line-height: 1.5;
@@ -787,13 +755,11 @@ html, body {
     }
     
     .footer-title {
-        font-size: 22px;
         margin-bottom: 15px;
         text-align: center;
     }
     
     .footer-subtitle {
-        font-size: 15px;
         margin-bottom: 20px;
         text-align: center;
     }
@@ -801,7 +767,6 @@ html, body {
     .catalog-item,
     .contact-info,
     .address {
-        font-size: 16px;
         text-align: center;
     }
 }
@@ -811,21 +776,12 @@ html, body {
         padding: 60px 0;
     }
     
-    .footer-title {
-        font-size: 20px;
-        text-align: center;
-    }
-    
-    .footer-subtitle {
-        font-size: 14px;
-        text-align: center;
-    }
-    
+    .footer-title,
+    .footer-subtitle,
     .catalog-item,
     .contact-info,
     .address {
         text-align: center;
-        font-size: 15px;
     }
 }
 
@@ -836,7 +792,7 @@ html, body {
 /* Категории товаров */
 
 .textpres h1 {
-    font-size: 50px;
+    font-size: clamp(28px, 4vw, 50px);
     font-weight: 800;
     text-align: center;
     margin-top: 74px;
@@ -844,7 +800,7 @@ html, body {
 }
 
 .textpres h2 {
-    font-size: 30px;
+    font-size: clamp(20px, 2.4vw, 30px);
     font-weight: normal;
     text-align: center;
     margin-bottom: 150px;
@@ -896,7 +852,7 @@ html, body {
 .product-name {
     font-family: 'Montserrat', sans-serif;
     font-weight: 800;
-    font-size: 30px;
+    font-size: clamp(20px, 2.4vw, 30px);
     color: #000;
     text-align: center;
     margin: 0;
@@ -968,7 +924,7 @@ html, body {
   max-width: 1077px;
   margin: 0 auto 120px;
   display: flex;
-  gap: 60px;
+  gap: clamp(24px, 4vw, 60px);
 }
 
 /* Слайдер */
@@ -1035,7 +991,7 @@ html, body {
 .add-to-cart {
   background-color: white;
   color: black;
-  font-size: 20px;
+  font-size: clamp(16px, 1.6vw, 20px);
   font-weight: bold;
   max-height: 51px;
   max-width: 649px;
@@ -1064,7 +1020,6 @@ html, body {
 
 @media (max-width: 1024px) {
   .product-page {
-    gap: 40px;
     padding: 0 20px;
   }
 
@@ -1080,7 +1035,6 @@ html, body {
 @media (max-width: 768px) {
   .product-page {
     flex-direction: column;
-    gap: 40px;
     margin-bottom: 80px;
   }
 
@@ -1116,7 +1070,7 @@ html, body {
   }
 
   .product-info h1 {
-    font-size: 20px;
+    font-size: clamp(18px, 2vw, 20px);
     margin-bottom: 20px;
   }
 
@@ -1126,11 +1080,11 @@ html, body {
   }
 
   .product-price {
-    font-size: 22px;
+    font-size: clamp(20px, 1.8vw, 22px);
   }
 
   .arrow {
-    font-size: 32px;
+    font-size: clamp(26px, 2.6vw, 32px);
   }
 }
 
@@ -1150,7 +1104,7 @@ html, body {
 .modal-box {
   background: #fff;
   padding: 30px;
-  width: 280px;
+  width: clamp(260px, 80vw, 300px);
   text-align: center;
   border-radius: 6px;
 }
@@ -1178,7 +1132,7 @@ html, body {
 
 
 .lk h2 {
-  font-size: 22px;
+  font-size: clamp(19px, 1.8vw, 22px);
   margin-bottom: 25px;
   color: #0C4589;
 }
@@ -1190,17 +1144,17 @@ html, body {
 }
 
 .user-info h3 {
-  font-size: 18px;
+  font-size: clamp(16px, 1.4vw, 18px);
   margin-bottom: 15px;
 }
 
 .user-info p {
-  font-size: 14px;
+  font-size: clamp(13px, 1.1vw, 14px);
   margin-bottom: 6px;
 }
 
 .cart-title {
-  font-size: 20px;
+  font-size: clamp(17px, 1.6vw, 20px);
   margin-bottom: 20px;
 }
 
@@ -1224,19 +1178,19 @@ html, body {
 }
 
 .cart-info h4 {
-  font-size: 15px;
+  font-size: clamp(13px, 1.2vw, 15px);
   margin-bottom: 6px;
   font-weight: 500;
 }
 
 .cart-info span {
-  font-size: 14px;
+  font-size: clamp(12px, 1.1vw, 14px);
   color: #333;
 }
 
 
 .cart-total {
-  width: 320px;
+  width: clamp(260px, 70vw, 320px);
   background: #0C4589;
   color: #fff;
   padding: 25px;
@@ -1281,7 +1235,7 @@ html, body {
 
 .modal-box {
   background: #fff;
-  width: 300px;
+  width: clamp(260px, 80vw, 300px);
   padding: 30px;
   text-align: center;
 }
@@ -1407,35 +1361,14 @@ html, body {
 /* адаптив лк и корзины */
 
 @media (max-width: 768px) {
-  .lk h2 {
-    font-size: 24px;
-  }
-
-  .user-info h3 {
-    font-size: 20px;
-  }
-
-  .user-info p,
-  .cart-info p,
-  .cart-info span {
-    font-size: 16px;
-  }
-    .lk {
+  .lk {
     margin-bottom: 60px;
   }
-  
 }
 
 
 @media (max-width: 480px) {
-  .lk h2 {
-    font-size: 22px;
-  }
-
-  .cart-info p {
-    font-size: 15px;
-  }
-    .lk {
+  .lk {
     margin-bottom: 40px;
   }
 }

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АйТочка</title>
+    <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body data-page="product">
+
+<!-- Шапка -->
+<div class="color">
+    <header class="shapka">
+      <a href="/index.html">
+        <img src="/images/logo_shapka.svg" alt="АйТочка">
+      </a>
+        <a href="/category.html?slug=iphone-17" class="shapkalist">iPhone</a>
+        <a href="/category.html?slug=ipad" class="shapkalist">iPad</a>
+        <a href="/category.html?slug=mac" class="shapkalist">Mac</a>
+        <a href="/category.html?slug=watch" class="shapkalist">Watch</a>
+        <button class="shapka_btn" id="accountBtn">
+            Личный кабинет
+        </button>
+
+        <!-- Бургер -->
+        <div class="burger">
+            <span></span>
+        </div>
+    </header>
+</div>
+
+<main>
+    <!-- Хлебные крошки -->
+<nav class="breadcrumbs">
+  <a href="/index.html">Главная</a>
+  <span>/</span>
+  <a href="/catalog.html">Каталог</a>
+  <span>/</span>
+  <a href="/category.html?slug=iphone-17" id="crumbCategory">iPhone 17</a>
+</nav>
+
+<section class="product-page">
+
+  <!-- Слайдер -->
+<div class="product-slider">
+  <button class="arrow left">&#10094;</button>
+
+  <img
+    id="mainImage"
+    src="/images/17promaxORANGE.jpg"
+    alt="Товар"
+  >
+
+  <button class="arrow right">&#10095;</button>
+</div>
+
+
+  <!-- Информация о товаре -->
+  <div class="product-info">
+    <h1 id="productTitle">Загрузка товара...</h1>
+
+    <p class="product-warning" id="productDescription"></p>
+
+    <div class="product-options">
+      <div class="option">
+        <span>Цвет</span>
+        <div class="badge" id="optColor">—</div>
+      </div>
+
+      <div class="option">
+        <span>Память</span>
+        <div class="badge" id="optStorage">—</div>
+      </div>
+
+      <div class="option">
+        <span>Связь</span>
+        <div class="badge" id="optSim">—</div>
+      </div>
+    </div>
+
+    <div class="product-price" id="productPrice"></div>
+
+    <button class="add-to-cart" id="productAddBtn" onclick="">В корзину</button>
+
+  </div>
+
+</section>
+    <div class="new-title">
+        <h1>Похожие товары</h1>
+    </div>
+
+    <!-- Контейнер с айфонами -->
+<section class="cards">
+<div class="grid iphone-grid" id="similarProducts"></div>
+</section>
+</main>
+<footer>
+  <!-- Футер -->
+<div class="footer">
+  <div class="footer-content">
+
+    <div class="footer-column">
+      <h1 class="footer-title">Каталог</h1>
+      <p class="footer-subtitle">Специализируемся на технике</p>
+      <div class="catalog-items">
+        <a class="catalog-item" href="/category.html?slug=iphone-17" style="text-decoration:none;">iPhone</a>
+        <a class="catalog-item" href="/category.html?slug=watch" style="text-decoration:none;">Watch</a>
+        <a class="catalog-item" href="/category.html?slug=mac" style="text-decoration:none;">Mac</a>
+        <a class="catalog-item" href="/category.html?slug=ipad" style="text-decoration:none;">iPad</a>
+      </div>
+    </div>
+
+    <div class="footer-column">
+      <h1 class="footer-title">Контакты</h1>
+      <p class="contact-info">+7 (3532) 60–77–44</p>
+      <p class="contact-info">itochka.store@gmail.com</p>
+    </div>
+
+    <div class="footer-column">
+      <h1 class="footer-title">Адрес</h1>
+      <p class="address">г. Оренбург, ул. 8 Марта, 36</p>
+    </div>
+
+  </div>
+</div>
+</footer>
+
+<div class="modal" id="authModal">
+  <div class="modal-box">
+    <h3>Вход</h3>
+    <input id="loginInput" placeholder="Логин">
+    <button onclick="login()">Войти</button>
+  </div>
+</div>
+    <div class="go-top">▲</div>
+    <script src="/js/app.js"></script>
+    <script src="/js/slider.js"></script>
+</body>
+</html>

@@ -3,9 +3,16 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "db:init": "node db/init.js",
+    "db:init:host": "node db/init-host.js",
+    "admin:password": "node db/admin-password.js"
   },
   "dependencies": {
-    "express": "^4.22.3"
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.22.3",
+    "mysql2": "^3.27.0"
   }
 }
