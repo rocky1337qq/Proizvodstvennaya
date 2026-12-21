@@ -1,4 +1,5 @@
 require('dotenv').config();
+const fs = require('fs');
 const path = require('path');
 const express = require('express');
 const cookieParser = require('cookie-parser');
@@ -50,6 +51,18 @@ app.use((err, req, res, next) => {
   res.status(500).json({ error: 'Ошибка сервера' });
 });
 
+// Схема идемпотентна: CREATE TABLE IF NOT EXISTS + INSERT IGNORE.
+// Это позволяет подниматься на чистой БД без ручного db:init:host.
+async function ensureSchema() {
+  const c = await mysql.createConnection(dbConfig({ multipleStatements: true }));
+  try {
+    await c.query('SET NAMES utf8mb4');
+    await c.query(fs.readFileSync(path.join(__dirname, 'db', 'schema-hosting.sql'), 'utf8'));
+  } finally {
+    await c.end();
+  }
+}
+
 async function ensureAdmin() {
   const adminEmail = (process.env.ADMIN_EMAIL || 'admin@aitochka.ru').trim().toLowerCase();
   const [rows] = await db.query('SELECT id FROM users WHERE email = ? LIMIT 1', [adminEmail]);
@@ -76,6 +89,7 @@ async function start() {
   const conn = await db.getConnection();
   await conn.ping();
   conn.release();
+  await ensureSchema();
   await ensureAdmin();
   app.listen(PORT, () => {
     console.log(`Aitochka: http://localhost:${PORT}`);
@@ -84,6 +98,6 @@ async function start() {
 
 start().catch((err) => {
   console.error('Failed to start server:', err.message);
-  console.error('Make sure MySQL is running and the database is initialized (npm run db:init).');
+  console.error('Make sure MySQL is running and DB_NAME exists. Tables are created automatically on start.');
   process.exit(1);
 });
